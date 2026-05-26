@@ -1,0 +1,88 @@
+Goopy By Goopy_Games+
+
+Hello, thank you so much for your purchase of this asset! It means a lot! This text document covers in depth the type of sprites included and recommendations for how to use them.
+
+General recommendations - provided is a 1x sheet which is the recommended size sheet to use in your game editor then scale up the screen view of the game. this will save you and the people playing your game memory space.
+
+The dimensions of each sprite in total is 96 by 96. Putting in these dimensions when separating the file in your editor should allow it to easily be implemented in your editor of choice for the sprite sheet. 
+
+
+-- Included Items --
+
+
+Base Design 
+Various 1 Frame Poses for Expressions
+Player Life  / Map  Icon With three faces (Which can be used with our free UI Player pack seen here - https://goopy-games-plus.itch.io/ui-bars-game-ui )
+Crouch  Pose
+Slide Dodge Pose
+Squish (Inverse Crouch  / Bump Wall Animation)  
+Win Pose 
+Idle  
+An Alt-Idle (Yawning) 
+Walk 
+Run 
+Jumping
+Item Use Pose
+Guard  (Transition and loop effect, as well as on hit effects) 
+Light Hit 
+Heavy Hit (Hard knockdown animation example included)
+Mid Air Attack (Single sweeping hat swing)
+Melee Attack (Two-swing hat  combo)
+Ranged Attack  (Blasting  various projectiles from its hat)
+Elemental Hit Pallets (Electric, Fire, and Ice Variants! These can also be used with the free Hit Effects pack seen here  -  https://goopy-games-plus.itch.io/hit-effects-lighting-fire-and-ice )
+Special Move (An attack in which they launch off multiple projectiles ending in a giant firework blast! This animation also has two variants on the firework blast!)
+Various Particle Effects
+All Unused Frames (In case something in there strikes your fancy!)
+
+
+--- Character Default frames ---
+
+- Base Design - Simple one frames that show default froze pose of the character 
+ 
+- Various 1 Frame Poses for Expressions - These are reaction type faces, good to use as hold frames for dialogues or cutscenes  
+
+- Player Life  / Map  Icon With three faces - As the name suggests this is meant to be used as a type of life and map icon. It is also designed to work with the Game UI and Icon pack.
+
+- Game UI And Icons (With various pallets , effects, bars, and variants) - This has various different setups to make a Ui that would work for various games. The main version of this ui has the Player life, an hp gauge and a meter that can go up to 10.
+
+- Crouch  Pose - This is crouch one frame pose, meant to be used if a character holds down on the controls 
+
+- Slide Dodge Pose - Meant to be used as a type of slide or dodge that happens if the character does an input to move while crouched and / or Guarding 
+
+- Squish (Inverse Crouch  / Bump Wall Animation) - This animation is meant to play if the character bumps into a wall or another friendly object  
+
+- Win Pose  - This is meant as a victory or summon type pose.
+
+- Idle - This is the default of the idle animation, meant to play when the character is not moving.
+ 
+- An Alt-Idle (Yawning) - To break up the idle animation, this is provided as an item to play if the character stays still for a brief while
+
+- Walk - This animation is the default speed if doing a walking animation and is meant to play if the character moves in any direction.
+
+- Run - This animation is meant to play when taking on a running speed and is meant to play if the character moves in any direction.
+
+- Jumping - This is broken into three key frames: up, middle, and down. meant to play when the upward velocity is high, when it is transitioning to falling, the middle one will play, then it will go to the down frame when falling 
+
+- Item Use Pose - this is meant to play if the character finds or uses an item. The life UI icon is used as an example here.
+
+- Guard  (Transition and loop effect, as well as on hit effects) - this has a transition into the guard and then a guard effect that plays while the character holds their guard.
+
+- Light Hit -  Meant as an animation to play if you take a minor hit from a source of damage and need to apply knockback. 
+
+- Heavy Hit (Hard knockdown animation example included) - a bit more complicated, but meant to play if the player takes a particularly large hit or a hit midair, they then should get knockback similar to what is seen in the animation example.
+
+- Elemental Hit Pallets (Electric, Fire, and Ice Variants!) - similar to the light hit but meant to play if taking any form of elemental type damage
+
+- All Unused Frames (In case something in there strikes your fancy!) - use at your own discretion, as these frames were scrapped for one reason or another. 
+
+
+
+--- Unique to character frames ---
+
+- Mid Air Attack (Single sweeping hat swing) - This is meant to play if you do the standard attack midair and should have a hitbox to about match the swing area 
+
+- Melee Attack (Two-swing hat combo) - This is meant to play if you do the standard attack on the ground, you can also have it where the two swings chain into each other if the button is held to do a type of pummel attack 
+
+- Unique Attack  (Blasting various projectiles from its hat) - this is meant to be a bullet-type attack where the hat briefly charges up and then fires out randomly any of the bullets that are seen, each one can have unique properties such as the boomerang coming back to goopy after flying a certain distance, and so on.
+
+- Special Move (An attack in which they launch off multiple projectiles ending in a giant firework blast! This animation also has two variants on the firework blast!) - this attack works similarly to the unique attack at first where it does two shots out upwards first which each can blast out a handful of the default projectiles in random directions, then it charges up for the last attack which randomly choose one of the three firework types to explode into. Feel free to add more of the items flying off when this happens!
